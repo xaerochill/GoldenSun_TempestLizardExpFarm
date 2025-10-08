@@ -3,14 +3,14 @@ Script to farm Tempest Lizard in Golden Sun up to level up to 40 to get the Retr
 
 Not tested with speed-up
 
-Technical notes:
+# Technical notes:
  1. Run in your Python IDE of choice (so you can stop the commands if it fails), then quickly Alt-Tab to the emulator
     * Status updates will be provided in the IDE's console- useful for seeing if wait-times are wrong
  2. Requires pydirectinput library to feed into DirectX applications
     * Other (older) windows keystroke methods will not work
        * (e.g. keybd_event functionality does not work)
 
-Game-state requirements/caveats:
+# Game-state requirements/caveats:
  1. The savefile must be in slot 1
     * Saved on World Map at Crossbone Isle
       * Saved just below the Tornado with the Tempest Lizard
@@ -20,7 +20,7 @@ Game-state requirements/caveats:
  5. All djinn assigned to their primary element user (e.g. Earth->Isaac)
  6. Must have inventory space for a stack of potions for all fighters
 
-Gameplay notes:
+# Gameplay notes:
  1. If your entire team levels up at once (unlikely), the wait time after the fight but before Djinn reset may not be long enough
     * (Increase time.sleep(15) at the end of turn 3, or do that one manually)
  2. No point in selling excess potions, you should hit the gold cap (999,999 Coins) before level 40
@@ -33,4 +33,4 @@ Gameplay notes:
     * (lvl40-lvl25)/ExpPerKill= KillsTo_lvl40
     * (418,674-60,893)/1,768 ~= 203 kills required
 
-This took me ~7 hours of game time
+# This took me ~7 hours of game time
