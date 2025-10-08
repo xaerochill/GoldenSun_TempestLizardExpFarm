@@ -3,6 +3,9 @@ Script to farm Tempest Lizard in Golden Sun up to level up to 40 to get the Retr
 
 Not tested with speed-up
 
+# Video of usage:
+https://youtu.be/tFoXlyN5MXU
+
 # Technical notes:
  1. Run in your Python IDE of choice (so you can stop the commands if it fails), then quickly Alt-Tab to the emulator
     * Status updates will be provided in the IDE's console- useful for seeing if wait-times are wrong
