@@ -47,9 +47,9 @@ NumFights = 2 # Number of Fights to run
 AltTabTime = 1 # Seconds
 #--------------------Controls-------------------
 # If you remapped your keys, you'll need to change this
-Akey = 'x'
-Bkey = 'z'
-Selectkey = 'w'
+Akey = 'a'
+Bkey = 'd'
+Selectkey = 'backspace'
 Startkey = 'enter'
 Resetkey = 'h'
 # Leftkey= Left Arrow Key, etc.
@@ -57,6 +57,7 @@ Rightkey = 'right'
 Leftkey = 'left'
 Upkey = 'up'
 Downkey = 'down'
+Rkey = 'e'
 #-----------------------------------------------
 import time,pydirectinput
 # Gives you x seconds to Alt-Tab into the emulator
@@ -170,22 +171,9 @@ def ResetDjinn():
     pydirectinput.press(Akey)
     pydirectinput.press(Rightkey)
     pydirectinput.press(Akey)
-    pydirectinput.press(Selectkey) # Flint
-    pydirectinput.press(Downkey)
-    pydirectinput.press(Selectkey) # Granite
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Selectkey) # Bane
-    pydirectinput.press(Rightkey)
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Selectkey) # Flash
-    pydirectinput.press(Downkey)
-    pydirectinput.press(Leftkey)
-    pydirectinput.press(Leftkey)
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Upkey)
-    pydirectinput.press(Selectkey) # Spritz
+    pydirectinput.keyDown(Rkey)
+    pydirectinput.press(Selectkey) # Reset all
+    pydirectinput.keyUp(Rkey)
     pydirectinput.press(Bkey)
     pydirectinput.press(Bkey)
 def MoveToInterior():
@@ -254,5 +242,4 @@ def MultiFight(num):
             pydirectinput.press(Resetkey)
             time.sleep(11)
 #--------------------Run------------------------
-MultiFight(NumFights)
-
+MultiFight(300)
